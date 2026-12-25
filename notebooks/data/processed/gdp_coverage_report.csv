@@ -1,0 +1,221 @@
+country,iso_code,Total_Records,Available_GDP,Missing_GDP,GDP_Completeness_Pct,Coverage_Category
+American Samoa,ASM,25,0,25,0.0,No GDP Data
+Antarctica,ATA,25,0,25,0.0,No GDP Data
+Antigua and Barbuda,ATG,25,0,25,0.0,No GDP Data
+Aruba,ABW,25,0,25,0.0,No GDP Data
+Bahamas,BHS,25,0,25,0.0,No GDP Data
+Bhutan,BTN,25,0,25,0.0,No GDP Data
+Bermuda,BMU,25,0,25,0.0,No GDP Data
+Belize,BLZ,25,0,25,0.0,No GDP Data
+British Virgin Islands,VGB,25,0,25,0.0,No GDP Data
+Brunei,BRN,25,0,25,0.0,No GDP Data
+Cook Islands,COK,25,0,25,0.0,No GDP Data
+Eritrea,ERI,25,0,25,0.0,No GDP Data
+Curacao,CUW,13,0,13,0.0,No GDP Data
+East Timor,TLS,22,0,22,0.0,No GDP Data
+Cayman Islands,CYM,25,0,25,0.0,No GDP Data
+Faroe Islands,FRO,25,0,25,0.0,No GDP Data
+Kiribati,KIR,25,0,25,0.0,No GDP Data
+Martinique,MTQ,25,0,25,0.0,No GDP Data
+Micronesia (country),FSM,25,0,25,0.0,No GDP Data
+Macao,MAC,25,0,25,0.0,No GDP Data
+Maldives,MDV,25,0,25,0.0,No GDP Data
+Guyana,GUY,25,0,25,0.0,No GDP Data
+Guadeloupe,GLP,25,0,25,0.0,No GDP Data
+Guam,GUM,25,0,25,0.0,No GDP Data
+Greenland,GRL,25,0,25,0.0,No GDP Data
+Grenada,GRD,25,0,25,0.0,No GDP Data
+French Polynesia,PYF,25,0,25,0.0,No GDP Data
+Gibraltar,GIB,25,0,25,0.0,No GDP Data
+Fiji,FJI,25,0,25,0.0,No GDP Data
+French Guiana,GUF,25,0,25,0.0,No GDP Data
+Falkland Islands,FLK,25,0,25,0.0,No GDP Data
+Montserrat,MSR,25,0,25,0.0,No GDP Data
+Reunion,REU,25,0,25,0.0,No GDP Data
+Saint Kitts and Nevis,KNA,25,0,25,0.0,No GDP Data
+Saint Helena,SHN,25,0,25,0.0,No GDP Data
+Saint Pierre and Miquelon,SPM,25,0,25,0.0,No GDP Data
+Saint Vincent and the Grenadines,VCT,25,0,25,0.0,No GDP Data
+Samoa,WSM,25,0,25,0.0,No GDP Data
+Solomon Islands,SLB,25,0,25,0.0,No GDP Data
+Somalia,SOM,25,0,25,0.0,No GDP Data
+Tonga,TON,25,0,25,0.0,No GDP Data
+Turks and Caicos Islands,TCA,25,0,25,0.0,No GDP Data
+Tuvalu,TUV,25,0,25,0.0,No GDP Data
+United States Virgin Islands,VIR,25,0,25,0.0,No GDP Data
+Vanuatu,VUT,25,0,25,0.0,No GDP Data
+Western Sahara,ESH,25,0,25,0.0,No GDP Data
+Suriname,SUR,25,0,25,0.0,No GDP Data
+Sudan,SDN,25,0,25,0.0,No GDP Data
+South Sudan,SSD,13,0,13,0.0,No GDP Data
+Niue,NIU,25,0,25,0.0,No GDP Data
+Papua New Guinea,PNG,25,0,25,0.0,No GDP Data
+Northern Mariana Islands,MNP,25,0,25,0.0,No GDP Data
+Nauru,NRU,25,0,25,0.0,No GDP Data
+Netherlands Antilles,ANT,25,0,25,0.0,No GDP Data
+New Caledonia,NCL,25,0,25,0.0,No GDP Data
+Montenegro,MNE,20,18,2,90.0,High Coverage
+Burundi,BDI,25,23,2,92.0,High Coverage
+Burkina Faso,BFA,25,23,2,92.0,High Coverage
+Bulgaria,BGR,25,23,2,92.0,High Coverage
+Brazil,BRA,25,23,2,92.0,High Coverage
+Bosnia and Herzegovina,BIH,25,23,2,92.0,High Coverage
+Cape Verde,CPV,25,23,2,92.0,High Coverage
+Canada,CAN,25,23,2,92.0,High Coverage
+Australia,AUS,25,23,2,92.0,High Coverage
+Estonia,EST,25,23,2,92.0,High Coverage
+Equatorial Guinea,GNQ,25,23,2,92.0,High Coverage
+El Salvador,SLV,25,23,2,92.0,High Coverage
+Egypt,EGY,25,23,2,92.0,High Coverage
+Dominican Republic,DOM,25,23,2,92.0,High Coverage
+Ecuador,ECU,25,23,2,92.0,High Coverage
+Djibouti,DJI,25,23,2,92.0,High Coverage
+Dominica,DMA,25,23,2,92.0,High Coverage
+Czechia,CZE,25,23,2,92.0,High Coverage
+Cyprus,CYP,25,23,2,92.0,High Coverage
+Denmark,DNK,25,23,2,92.0,High Coverage
+Democratic Republic of Congo,COD,25,23,2,92.0,High Coverage
+Cuba,CUB,25,23,2,92.0,High Coverage
+Costa Rica,CRI,25,23,2,92.0,High Coverage
+Cote d'Ivoire,CIV,25,23,2,92.0,High Coverage
+Croatia,HRV,25,23,2,92.0,High Coverage
+Greece,GRC,25,23,2,92.0,High Coverage
+Ghana,GHA,25,23,2,92.0,High Coverage
+Germany,DEU,25,23,2,92.0,High Coverage
+Georgia,GEO,25,23,2,92.0,High Coverage
+Gabon,GAB,25,23,2,92.0,High Coverage
+Guatemala,GTM,25,23,2,92.0,High Coverage
+Guinea,GIN,25,23,2,92.0,High Coverage
+Guinea-Bissau,GNB,25,23,2,92.0,High Coverage
+Haiti,HTI,25,23,2,92.0,High Coverage
+Honduras,HND,25,23,2,92.0,High Coverage
+Hong Kong,HKG,25,23,2,92.0,High Coverage
+Gambia,GMB,25,23,2,92.0,High Coverage
+France,FRA,25,23,2,92.0,High Coverage
+Finland,FIN,25,23,2,92.0,High Coverage
+Eswatini,SWZ,25,23,2,92.0,High Coverage
+Ethiopia,ETH,25,23,2,92.0,High Coverage
+Iran,IRN,25,23,2,92.0,High Coverage
+Indonesia,IDN,25,23,2,92.0,High Coverage
+India,IND,25,23,2,92.0,High Coverage
+Iceland,ISL,25,23,2,92.0,High Coverage
+Hungary,HUN,25,23,2,92.0,High Coverage
+Iraq,IRQ,25,23,2,92.0,High Coverage
+Israel,ISR,25,23,2,92.0,High Coverage
+Cambodia,KHM,25,23,2,92.0,High Coverage
+Chile,CHL,25,23,2,92.0,High Coverage
+China,CHN,25,23,2,92.0,High Coverage
+Comoros,COM,25,23,2,92.0,High Coverage
+Colombia,COL,25,23,2,92.0,High Coverage
+Congo,COG,25,23,2,92.0,High Coverage
+Central African Republic,CAF,25,23,2,92.0,High Coverage
+Chad,TCD,25,23,2,92.0,High Coverage
+Cameroon,CMR,25,23,2,92.0,High Coverage
+Bangladesh,BGD,25,23,2,92.0,High Coverage
+Bahrain,BHR,25,23,2,92.0,High Coverage
+Azerbaijan,AZE,25,23,2,92.0,High Coverage
+Austria,AUT,25,23,2,92.0,High Coverage
+Armenia,ARM,25,23,2,92.0,High Coverage
+Belarus,BLR,25,23,2,92.0,High Coverage
+Belgium,BEL,25,23,2,92.0,High Coverage
+Barbados,BRB,25,23,2,92.0,High Coverage
+Bolivia,BOL,25,23,2,92.0,High Coverage
+Benin,BEN,25,23,2,92.0,High Coverage
+Botswana,BWA,25,23,2,92.0,High Coverage
+Angola,AGO,25,23,2,92.0,High Coverage
+Argentina,ARG,25,23,2,92.0,High Coverage
+Albania,ALB,25,23,2,92.0,High Coverage
+Algeria,DZA,25,23,2,92.0,High Coverage
+Afghanistan,AFG,25,23,2,92.0,High Coverage
+Mexico,MEX,25,23,2,92.0,High Coverage
+Mauritius,MUS,25,23,2,92.0,High Coverage
+Mauritania,MRT,25,23,2,92.0,High Coverage
+Malta,MLT,25,23,2,92.0,High Coverage
+Mali,MLI,25,23,2,92.0,High Coverage
+Madagascar,MDG,25,23,2,92.0,High Coverage
+Malawi,MWI,25,23,2,92.0,High Coverage
+Malaysia,MYS,25,23,2,92.0,High Coverage
+Libya,LBY,25,23,2,92.0,High Coverage
+Lithuania,LTU,25,23,2,92.0,High Coverage
+Liberia,LBR,25,23,2,92.0,High Coverage
+Luxembourg,LUX,25,23,2,92.0,High Coverage
+Laos,LAO,25,23,2,92.0,High Coverage
+Latvia,LVA,25,23,2,92.0,High Coverage
+Lebanon,LBN,25,23,2,92.0,High Coverage
+Lesotho,LSO,25,23,2,92.0,High Coverage
+Italy,ITA,25,23,2,92.0,High Coverage
+Jordan,JOR,25,23,2,92.0,High Coverage
+Japan,JPN,25,23,2,92.0,High Coverage
+Jamaica,JAM,25,23,2,92.0,High Coverage
+Kyrgyzstan,KGZ,25,23,2,92.0,High Coverage
+Kuwait,KWT,25,23,2,92.0,High Coverage
+Kenya,KEN,25,23,2,92.0,High Coverage
+Kazakhstan,KAZ,25,23,2,92.0,High Coverage
+Ireland,IRL,25,23,2,92.0,High Coverage
+Myanmar,MMR,25,23,2,92.0,High Coverage
+Namibia,NAM,25,23,2,92.0,High Coverage
+Niger,NER,25,23,2,92.0,High Coverage
+North Macedonia,MKD,25,23,2,92.0,High Coverage
+Nicaragua,NIC,25,23,2,92.0,High Coverage
+New Zealand,NZL,25,23,2,92.0,High Coverage
+North Korea,PRK,25,23,2,92.0,High Coverage
+Portugal,PRT,25,23,2,92.0,High Coverage
+Poland,POL,25,23,2,92.0,High Coverage
+Philippines,PHL,25,23,2,92.0,High Coverage
+Peru,PER,25,23,2,92.0,High Coverage
+Paraguay,PRY,25,23,2,92.0,High Coverage
+Panama,PAN,25,23,2,92.0,High Coverage
+Palestine,PSE,25,23,2,92.0,High Coverage
+Pakistan,PAK,25,23,2,92.0,High Coverage
+Nigeria,NGA,25,23,2,92.0,High Coverage
+Oman,OMN,25,23,2,92.0,High Coverage
+Norway,NOR,25,23,2,92.0,High Coverage
+Qatar,QAT,25,23,2,92.0,High Coverage
+Russia,RUS,25,23,2,92.0,High Coverage
+Rwanda,RWA,25,23,2,92.0,High Coverage
+Romania,ROU,25,23,2,92.0,High Coverage
+Puerto Rico,PRI,25,23,2,92.0,High Coverage
+Serbia,SRB,25,23,2,92.0,High Coverage
+Senegal,SEN,25,23,2,92.0,High Coverage
+Saudi Arabia,SAU,25,23,2,92.0,High Coverage
+Sao Tome and Principe,STP,25,23,2,92.0,High Coverage
+Saint Lucia,LCA,25,23,2,92.0,High Coverage
+Slovakia,SVK,25,23,2,92.0,High Coverage
+Seychelles,SYC,25,23,2,92.0,High Coverage
+Sierra Leone,SLE,25,23,2,92.0,High Coverage
+South Africa,ZAF,25,23,2,92.0,High Coverage
+Slovenia,SVN,25,23,2,92.0,High Coverage
+Mozambique,MOZ,25,23,2,92.0,High Coverage
+Nepal,NPL,25,23,2,92.0,High Coverage
+Netherlands,NLD,25,23,2,92.0,High Coverage
+Morocco,MAR,25,23,2,92.0,High Coverage
+Mongolia,MNG,25,23,2,92.0,High Coverage
+Moldova,MDA,25,23,2,92.0,High Coverage
+Switzerland,CHE,25,23,2,92.0,High Coverage
+Sweden,SWE,25,23,2,92.0,High Coverage
+Spain,ESP,25,23,2,92.0,High Coverage
+Sri Lanka,LKA,25,23,2,92.0,High Coverage
+South Korea,KOR,25,23,2,92.0,High Coverage
+Singapore,SGP,25,23,2,92.0,High Coverage
+Tanzania,TZA,25,23,2,92.0,High Coverage
+Syria,SYR,25,23,2,92.0,High Coverage
+Trinidad and Tobago,TTO,25,23,2,92.0,High Coverage
+Togo,TGO,25,23,2,92.0,High Coverage
+Turkey,TUR,25,23,2,92.0,High Coverage
+Tunisia,TUN,25,23,2,92.0,High Coverage
+Turkmenistan,TKM,25,23,2,92.0,High Coverage
+Thailand,THA,25,23,2,92.0,High Coverage
+Tajikistan,TJK,25,23,2,92.0,High Coverage
+Taiwan,TWN,25,23,2,92.0,High Coverage
+United Arab Emirates,ARE,25,23,2,92.0,High Coverage
+Ukraine,UKR,25,23,2,92.0,High Coverage
+Uganda,UGA,25,23,2,92.0,High Coverage
+United States,USA,25,23,2,92.0,High Coverage
+Uruguay,URY,25,23,2,92.0,High Coverage
+Uzbekistan,UZB,25,23,2,92.0,High Coverage
+Venezuela,VEN,25,23,2,92.0,High Coverage
+United Kingdom,GBR,25,23,2,92.0,High Coverage
+Vietnam,VNM,25,23,2,92.0,High Coverage
+Yemen,YEM,25,23,2,92.0,High Coverage
+Zambia,ZMB,25,23,2,92.0,High Coverage
+Zimbabwe,ZWE,25,23,2,92.0,High Coverage
